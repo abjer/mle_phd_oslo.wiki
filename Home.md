@@ -1,4 +1,4 @@
-Welcome to the information pages for the PhD course, [Topics in Econometrics: Machine Learning in Economics](https://www.uio.no/studier/emner/sv/oekonomi/ECON9104C/). 
+Welcome to the information pages for the PhD course, [Topics in Econometrics: Machine Learning in Economics](https://www.uio.no/studier/emner/sv/oekonomi/ECON9104C/). The purpose of this course is to introduce students to techniques and methods from machine learning within emphasis on application for research in economics.
 
 This page contains links to course information.
 
