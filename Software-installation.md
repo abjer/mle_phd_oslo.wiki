@@ -1,1 +1,0 @@
-In this course we will use Python
