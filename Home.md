@@ -2,5 +2,7 @@ Welcome to the information pages for the PhD course, [Topics in Econometrics: Ma
 
 This page contains links to course information.
 
-- [reading list](https://github.com/abjer/eml_oslo_phd/wiki/reading-list) with an overview of literature for each class.
-- [course schedule](https://github.com/abjer/eml_oslo_phd/wiki/Course-schedule) with teaching and examination plans. Links for the teaching classes on Zoom will be sent via email.
+- The [course schedule](https://github.com/abjer/eml_oslo_phd/wiki/Course-schedule) with teaching and examination plans. Links for the teaching classes on Zoom will be sent via email.
+- [Exam information](https://github.com/abjer/mle_phd_oslo/wiki/Examination), which describes when and how you will be assessed.
+- [Reading list](https://github.com/abjer/eml_oslo_phd/wiki/reading-list) with an overview of literature for each class.
+- Information on [software and installation](https://github.com/abjer/mle_phd_oslo/wiki/Software-and-installation), which describes how to install Python and the relevant modules.
