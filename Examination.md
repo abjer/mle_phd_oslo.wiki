@@ -6,4 +6,4 @@ This course has two exams that weight approximately equal in the overall assessm
 - Project proposal: 
   - Write a project proposal on how to use machine learning techniques within economic research. Applications include but are not limited to economic theory, econometrics and applied economics. 
   - Students must collaborate in groups of up to 3 students and write a paper of no longer than 3 pages (7,200 keystrokes excluding references, abstract).
-  - The deadline for hand-in is June 11 at 12.00 CET. The Hand-ins must be emailed to the course teacher.
+  - The deadline for hand-in is June 11 at 12.00 CET. The Hand-ins must be emailed to Tone Enger at UiO.
