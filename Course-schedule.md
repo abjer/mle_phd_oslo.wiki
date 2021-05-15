@@ -3,8 +3,8 @@ Teaching schedule
 
 Date  | Time  | Title 
 ------|------:|:--------
-May 31|09.00-11.00|Intro ML and linear models
-May 31|13.00-15.00|Effective ML
+May 31|09.00-11.00|Intro ML 
+May 31|13.00-15.00|Effective and linear ML
 June 1|09.00-11.00|Non-linear ML
 June 1|13.00-15.00|Unsupervised learning and auditing algorithmic properties
 June 2|09.00-11.00|Estimation with ML, part 1
