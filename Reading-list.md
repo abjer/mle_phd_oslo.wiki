@@ -47,6 +47,7 @@ We give an overview of non-linear machine learning models and outline how machin
     - Chapter 12 (pp. 379-418)
 
 *Inspirational*
+- [Naik, N., Raskar, R., & Hidalgo, C. A. (2016). Cities are physical too: Using computer vision to measure the quality and impact of urban appearance. American Economic Review, 106(5), 128-32.](https://doi.org/10.1257/aer.p20161030)
 - [Gebru, T., Krause, J., Wang, Y., Chen, D., Deng, J., Aiden, E. L., & Fei-Fei, L. (2017). *Using deep learning and Google Street View to estimate the demographic makeup of neighborhoods across the United States*. Proceedings of the National Academy of Sciences, 114(50), 13108-13113.](https://doi.org/10.1073/pnas.1700035114)
 - [Shen, Z., Zhang, R., Dell, M., Lee, B. C. G., Carlson, J., & Li, W. (2021). *LayoutParser: A Unified Toolkit for Deep Learning Based Document Image Analysis*. arXiv preprint arXiv:2103.15348.](https://arxiv.org/pdf/2103.15348)
 
