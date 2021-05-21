@@ -1,5 +1,5 @@
 
-Teaching schedule
+Teaching schedule, times are in CET.
 
 Date  | Time  | Title 
 ------|------:|:--------
