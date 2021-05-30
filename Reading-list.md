@@ -60,7 +60,9 @@ We give an overview of non-linear machine learning models and outline how machin
     - Chapter 11 (pp. 347-378)
 
 *Required - algorithmic audits*
+- Chouldechova, A., 2017. Fair prediction with disparate impact: A study of bias in recidivism prediction instruments. Big data, 5(2), pp.153-163.
 - Kleinberg, Jon, Jens Ludwig, Sendhil Mullainathan, and Ashesh Rambachan. "Algorithmic fairness." In AEA papers and proceedings, vol. 108, pp. 22-27. 2018.
+
 
 *Inspirational*
 - Buolamwini, Joy, and Timnit Gebru. "Gender shades: Intersectional accuracy disparities in commercial gender classification." In Conference on fairness, accountability and transparency, pp. 77-91. PMLR, 2018.
