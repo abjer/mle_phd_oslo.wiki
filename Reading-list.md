@@ -60,9 +60,10 @@ We give an overview of non-linear machine learning models and outline how machin
     - Chapter 11 (pp. 347-378)
 
 *Required - algorithmic audits*
-- (coming soon)
+- Kleinberg, Jon, Jens Ludwig, Sendhil Mullainathan, and Ashesh Rambachan. "Algorithmic fairness." In AEA papers and proceedings, vol. 108, pp. 22-27. 2018.
 
 *Inspirational*
+- Buolamwini, Joy, and Timnit Gebru. "Gender shades: Intersectional accuracy disparities in commercial gender classification." In Conference on fairness, accountability and transparency, pp. 77-91. PMLR, 2018.
 - [Hansen, S., McMahon, M., & Prat, A. (2018). *Transparency and deliberation within the FOMC: a computational linguistics approach*. The Quarterly Journal of Economics, 133(2), 801-870.](https://doi.org/10.1093/qje/qjx045)
 - [Hastings, J. S., Howison, M., & Inman, S. E. (2020). Predicting high-risk opioid prescriptions before they are given. Proceedings of the National Academy of Sciences, 117(4), 1917-1923.](https://doi.org/10.1073/pnas.1905355117)
 
