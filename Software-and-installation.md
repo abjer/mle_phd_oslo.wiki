@@ -1,3 +1,5 @@
+## Python installation
+
 In this course we will use the Python programming language for machine learning. As preparation for the course I ask you to install a number of packages and ensure they work.
 
 The easiest way to use the software is to install the Python distribution, [Anaconda](https://docs.anaconda.com/anaconda/install/). 
@@ -7,3 +9,5 @@ The easiest way to use the software is to install the Python distribution, [Anac
 
 You are also welcome to use own Python installation and make sure that everything works.
 
+## Github access
+Github can be used in a number of ways. The most common is command line or terminal. If you are new to Git I recommend using Github Desktop. Note you to add this repository to sync the data.
