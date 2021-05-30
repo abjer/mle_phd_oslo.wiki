@@ -55,7 +55,8 @@ We give an overview of non-linear machine learning models and outline how machin
 
 *Required - unsupervised*
 - PML
-    - Chapter 5 (pp.141-161, optional: 161-65).
+    - Chapter 5 (pp. 141-161, optional: 161-65).
+    - Chapter 8 (pp. 274-279)
     - Chapter 11 (pp. 347-378)
 
 *Required - algorithmic audits*
