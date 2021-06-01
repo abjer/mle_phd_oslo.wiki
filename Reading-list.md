@@ -69,8 +69,15 @@ We give an overview of non-linear machine learning models and outline how machin
 - [Hansen, S., McMahon, M., & Prat, A. (2018). *Transparency and deliberation within the FOMC: a computational linguistics approach*. The Quarterly Journal of Economics, 133(2), 801-870.](https://doi.org/10.1093/qje/qjx045)
 - [Hastings, J. S., Howison, M., & Inman, S. E. (2020). Predicting high-risk opioid prescriptions before they are given. Proceedings of the National Academy of Sciences, 117(4), 1917-1923.](https://doi.org/10.1073/pnas.1905355117)
 
+## Session 5: Causal trees, forests and more
 
-## Session 5: Double Machine Learning (DML)
+
+- [Athey, S., & Imbens, G. (2016). *Recursive partitioning for heterogeneous causal effects. Proceedings of the National Academy of Sciences*, 113(27), 7353-7360.](https://doi.org/10.1073/pnas.1510489113)
+- [Wager, S. and Athey, S., 2018. *Estimation and inference of heterogeneous treatment effects using random forests*. Journal of the American Statistical Association, 113(523), pp.1228-1242.](https://doi.org/10.1080/01621459.2017.1319839)
+- [Athey, S., Tibshirani, J. and Wager, S., 2019. *Generalized random forests*. The Annals of Statistics, 47(2), pp.1148-1178.](https://doi.org/10.1214/18-AOS1709)
+
+
+## Session 6: Double Machine Learning (DML)
 
 *DML for linear models*
 - [Belloni, A., Chernozhukov, V., & Hansen, C. 2014. *High-dimensional methods and inference on structural and treatment effects*. Journal of Economic Perspectives, 28(2), pp. 29-50.](https://doi.org/10.1257/jep.28.2.29)
@@ -80,13 +87,6 @@ We give an overview of non-linear machine learning models and outline how machin
 - [Chernozhukov, V., Chetverikov, D., Demirer, M., Duflo, E., Hansen, C., & Newey, W. (2017). *Double/debiased/neyman machine learning of treatment effects*. American Economic Review, 107(5), 261-65.](https://doi.org/10.1257/aer.p20171038)
 - [Chernozhukov, V., Chetverikov, D., Demirer, M., Duflo, E., Hansen, C., Newey, W., & Robins, J. (2018). *Double/debiased machine learning for treatment and structural parameters*.](https://doi.org/10.1111/ectj.12097)
 
-
-## Session 6: Causal trees, forests and more
-
-
-- [Athey, S., & Imbens, G. (2016). *Recursive partitioning for heterogeneous causal effects. Proceedings of the National Academy of Sciences*, 113(27), 7353-7360.](https://doi.org/10.1073/pnas.1510489113)
-- [Wager, S. and Athey, S., 2018. *Estimation and inference of heterogeneous treatment effects using random forests*. Journal of the American Statistical Association, 113(523), pp.1228-1242.](https://doi.org/10.1080/01621459.2017.1319839)
-- [Athey, S., Tibshirani, J. and Wager, S., 2019. *Generalized random forests*. The Annals of Statistics, 47(2), pp.1148-1178.](https://doi.org/10.1214/18-AOS1709)
 
 
 
